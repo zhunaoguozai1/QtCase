@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ICO/new.png</file>
+        <file>ICO/open.png</file>
+        <file>ICO/write.png</file>
+        <file>ICO/close.png</file>
+    </qresource>
+</RCC>

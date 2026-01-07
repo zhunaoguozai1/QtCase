@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/autoFit.png</file>
+        <file>images/Choose.png</file>
+        <file>images/close.png</file>
+        <file>images/dock.png</file>
+        <file>images/Info.png</file>
+        <file>images/left.png</file>
+        <file>images/next.png</file>
+        <file>images/original.png</file>
+        <file>images/previous.png</file>
+        <file>images/right.png</file>
+        <file>images/zoomIn.png</file>
+        <file>images/zoomOut.png</file>
+    </qresource>
+</RCC>

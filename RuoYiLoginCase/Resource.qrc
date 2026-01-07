@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/loginBackground.jpg</file>
+        <file>images/yzm.gif</file>
+        <file>icons/acount.svg</file>
+        <file>icons/checked.svg</file>
+        <file>icons/pwd.svg</file>
+        <file>icons/uncheck.svg</file>
+        <file>icons/uncheck_hover.svg</file>
+        <file>icons/yzm.svg</file>
+    </qresource>
+</RCC>

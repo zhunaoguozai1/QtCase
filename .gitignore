@@ -1,0 +1,25 @@
+# build outputs
+build/
+**/build/
+**/debug/
+**/Debug/
+**/release/
+**/Release/
+
+# Visual Studio cache
+.vs/
+**/.vs/
+
+# Qt Creator user files
+*.pro.user*
+*.user
+*.user.*
+
+# C/C++ build junk
+*.dll
+*.exe
+*.pdb
+*.obj
+*.ipch
+*.ilk
+*.idb
